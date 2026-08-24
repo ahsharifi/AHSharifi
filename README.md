@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 My name is Amirhossein Sharifi<br>🌱 I’m currently learning Python
+🔭 My name is Amirhossein Sharifi<br>🌱 I’m currently learning Django
 
 
 ## 🌐 Socials:
