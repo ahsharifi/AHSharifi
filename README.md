@@ -78,7 +78,7 @@ Leading and collaborating with TETA Team on digital projects, product developmen
 
 ## GitHub Activity
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ahsharifi&theme=transparent&hide_border=true&background=071C17&ring=10B981&fire=34D399&currStreakLabel=10B981&sideLabels=A7F3D0&currStreakNum=E5F5EF&sideNums=E5F5EF&dates=A7F3D0)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ahsharifi&theme=transparent&hide_border=true&background=050706&ring=10B981&fire=34D399&currStreakLabel=10B981&sideLabels=6EE7B7&currStreakNum=ECFDF5&sideNums=ECFDF5&dates=6EE7B7)
 
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/ahsharifi/ahsharifi/output/github-contribution-grid-snake.svg)
 
