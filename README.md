@@ -90,7 +90,7 @@ Leading and collaborating with TETA Team on digital projects, product developmen
 [![Discord](https://img.shields.io/badge/Discord-ahsharifi-211B32?style=flat-square&logo=discord&logoColor=5865F2)](https://discord.com/users/ahsharifi)
 [![Email](https://img.shields.io/badge/Email-Contact-211B32?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:ahsharifidev@gmail.com)
 [![Website](https://img.shields.io/badge/Website-ahsharifidev.ir-211B32?style=flat-square&logo=googlechrome&logoColor=C4B5FD)](https://ahsharifidev.ir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Add_Link-211B32?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ahsharifi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahsharifi-211B32?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ahsharifi)
 
 ---
 
