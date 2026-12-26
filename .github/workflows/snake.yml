@@ -18,7 +18,7 @@ jobs:
         with:
           github_user_name: ahsharifi
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%2310B981&color_dots=%23071C17,%23103C2F,%2310B981,%2334D399,%23A7F3D0
+            dist/github-contribution-grid-snake.svg?color_snake=%2310B981&color_dots=%23050706,%230B1711,%230D3022,%23065F46,%2310B981
 
       - name: Deploy to Output Branch
         uses: crazy-max/ghaction-github-pages@v4
